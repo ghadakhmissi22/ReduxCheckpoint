@@ -1,0 +1,35 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+h1 {
+  color: #333;
+}
+button {
+  padding: 0.5rem 1rem;
+  margin: 0.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #f0f0f0;
+}     
+p {
+  font-size: 1.2rem;
+  color: #666;
+}
+
+
+
+
+footer {
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: #999;
+}
+body {
+  font-family: Arial, sans-serif;
+  background-color: #e7aaaa;
+}

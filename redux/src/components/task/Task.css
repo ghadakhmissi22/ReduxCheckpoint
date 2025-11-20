@@ -1,0 +1,42 @@
+/* ...existing code... */
+.task-card{
+  background:var(--card);
+  border:1px solid #e6e9ee;
+  border-radius:8px;
+  padding:8px;
+  margin-bottom: 50px;
+}
+
+/* Header */
+.task-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:10px;
+  font-weight:600;
+  color:var(--text);
+}
+
+/* Done state */
+.task-header.done{
+  color:var(--muted);
+  text-decoration:line-through;
+  opacity:0.9;
+}
+
+/* Body */
+.task-body{
+  padding:10px;
+  border-top:1px solid #f1f3f5;
+  background:transparent;
+  color:var(--text);
+}
+
+/* Action buttons */
+.task-actions{
+  display:flex;
+  gap:8px;
+  margin-top:8px;
+  flex-wrap:wrap;
+}
+/* ...existing code... */
